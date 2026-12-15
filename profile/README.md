@@ -58,7 +58,7 @@ Our team actively explores emerging technologies to better serve our clients and
 
 * **🏢 Business:** [pacificnwcomputers.com](https://www.pacificnwcomputers.com)
 * **✍️ Blog:** [blog.pacificnwcomputers.com](https://blog.pacificnwcomputers.com)
-* **📧 Contact:** jon@pnwcomputers.com
+* **📧 Contact:** [pnwcomputers@pm.me](mailto:pnwcomputers@pm.me)
 
 <p align="left">
   <a href="https://www.pacificnwcomputers.com">
